@@ -1,12 +1,7 @@
-import "dotenv/config"
+import app from "./src/app.js";
+import config from "./src/config/index.js";
 
-import app from "./src/app.js"
-import { connectDatabase } from "./src/config/database.js";
-
-const PORT = process.env.PORT || 3000;
-const URI = process.env.URI;
-
-await connectDatabase(URI);
+const PORT = config.app.port;
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}...`);
-})
+});
