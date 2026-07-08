@@ -1,30 +1,16 @@
 {
-  "name": "contactbook",
+  "name": "backend1_ct44901_b2304069",
   "version": "1.0.0",
   "description": "contactbook",
-  "homepage": "https://github.com/wutdahack1337/contactbook#readme",
-  "bugs": {
-    "url": "https://github.com/wutdahack1337/contactbook/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/wutdahack1337/contactbook.git"
-  },
-  "license": "ISC",
-  "author": "wutdahack1337",
-  "type": "module",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --watch index.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "author": "",
+  "license": "ISC",
   "dependencies": {
     "cors": "^2.8.6",
-    "dotenv": "^17.4.2",
-    "express": "^5.2.1",
-    "mongoose": "^9.6.3"
-  },
-  "devDependencies": {
-    "prettier": "^3.8.3"
+    "express": "^5.2.1"
   }
 }
